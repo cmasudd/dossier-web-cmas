@@ -54,5 +54,12 @@
     "theme": "Herramientas",
     "description": "Herramienta web para analizar la sección de cables. Repositorio derivado de otro proyecto.",
     "preview": "assets/previews/analizadorDeseccionCables.webp"
+  },
+  {
+    "title": "Índice de repositorios",
+    "repo": "indice-repositorios",
+    "theme": "Herramientas",
+    "description": "Catálogo de repositorios derivados de AleReb y publicados en la cuenta cmasudd.",
+    "preview": "assets/previews/indice-repositorios.webp"
   }
 ]
